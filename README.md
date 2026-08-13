@@ -1,45 +1,26 @@
 Sales-Performance-Dashboard-Power-BI
 
-🔍 Project Overview
+📌 Project Overview
 
-This project analyzes sales data to track business performance, identify growth opportunities, and support strategic decision-making. The dashboard provides insights into revenue, profit, customer behavior, and product performance through interactive visualizations.
+Developed an interactive Super Store Sales Dashboard to analyze overall sales performance, profitability, orders, regional performance, customer segments, payment methods, shipping modes, and product categories. The dashboard provides a consolidated view of business performance and helps identify high-performing regions, products, customer segments, and sales trends.
 
 🛠 Tools & Technologies
 
-Power BI – Data modeling, DAX, dashboard creation
-Power Query – Data cleaning & transformation
-Excel / CSV – Data source (SuperStore Sales Dataset)
-DAX – Measures & calculated columns
+Power BI | Power Query | DAX | Excel/CSV
 
-📌 Key KPIs & Metrics
+📊 Key Analysis & Insights
+1. Analyzed overall business performance with $1.57M sales, 22K orders, and $175.26K profit.
+2. Compared sales across regions, with the West region contributing the highest share (33%), followed by East (29%), Central (22%), and South (16%).
+3. Analyzed customer segments, where Consumer accounted for 48% of sales, followed by Corporate (33%) and Home Office (19%).
+4. Examined payment methods, with COD contributing 43%, Online 35%, and Cards 22%.
+5. Compared shipping modes, with Standard Class generating the highest sales, followed by Second Class, First Class, and Same Day.
+6. Analyzed product categories, with Office Supplies contributing the highest sales (approximately $0.64M), followed by Technology and Furniture.
+7. Identified top-performing sub-categories, including Phones, Chairs, Binders, and Storage.
+8. Compared monthly sales and profit trends across 2019 and 2020 to understand changes in business performance over time.
+9. Used geographical analysis to visualize sales distribution across states.
 
-Total Sales
-Total Profit
-Profit Margin (%)
-Total Orders
-Average Order Value
-Quantity Sold
-Sales Growth (MoM / YoY)
-
-📊 Dashboard Features
-
-Sales & profit analysis by region, category & sub-category
-Monthly and yearly sales trends
-Customer segment performance analysis
-Top & bottom performing products
-Interactive slicers (Region, Category, Segment, Year)
-
-🧹 Data Cleaning & Transformation
-
-Removed duplicate and missing values
-Standardized date and category fields
-Created calculated measures using DAX
-Built relationships between tables for accurate reporting
-
-💡 Business Insights
-
-Identified high-profit and low-profit product categories
-Analyzed regional sales performance
-Discovered customer segments driving maximum revenue
-
-Helped management focus on profitable products and regions
+🧹Data Preparation
+Cleaned and transformed sales data using Power Query.
+Standardized fields such as dates, regions, categories, and payment/shipping information.
+Created calculated measures and KPIs using DAX.
+Built an interactive dashboard with filters for year and region.
